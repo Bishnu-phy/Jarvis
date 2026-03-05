@@ -15,7 +15,7 @@ def processCommand(command):
         speak("Opening Google")
         webbrowser.open("https://google.com")
     elif "open github" in command.lower():
-        speak ("opening facebbok") 
+        speak ("opening github") 
         webbrowser.open("http://github.com")
     elif "open youtube" in command.lower(): 
         speak("opening youtube") 
